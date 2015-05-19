@@ -6,3 +6,5 @@ Cosmo have a complete set of services including:
 * **UI Services**: Create views without HTML, CSS or JavaScript using a Bootstrap set of controls.
 * **Communication Services**: Send and receive data in multiple ways. Private messaging between users.
 * **File Services**: File storage management.
+
+Cosmo is developed in a modular architecure that enable developers to use the provided modules for each service or develop their own to adapt Cosmo to an existing infraestructure and/or architecture.
