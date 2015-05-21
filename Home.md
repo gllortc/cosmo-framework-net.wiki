@@ -22,4 +22,4 @@ Send and receive data in multiple ways. Private messaging between users.
 File storage management.
 
 #### [[Logging Services]]
-Unificated layer to logging all application events. Configurable with file, database or any other support.
+Unificated layer to logging all application events. Configurable with file, database or any other storage support.
