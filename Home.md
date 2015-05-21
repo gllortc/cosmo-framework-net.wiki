@@ -3,6 +3,7 @@ Cosmo is a framework that helps developers to create powerful web applications i
 
 ## Architecture
 Cosmo have an architecture oriented to offer basic application services in a simplest way:
+* **[[Data Services]]**: Management of all database (and other data sources) connections in a unique and simple to use interface. Supports all SQL operations, predefined lists and reports, etc.
 * **[[Security Services]]**: Authentication and athorization.
 * **[[UI Services]]**: Create views without HTML, CSS or JavaScript using a Bootstrap set of controls.
 * **[[Communication Services]]**: Send and receive data in multiple ways. Private messaging between users.
