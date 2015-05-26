@@ -2,6 +2,8 @@ Cosmo Data Services implements an unified data access layer to simplify developi
 
 ### Configuration
 
+In this section of ```cosmo.config.xml``` you define all the connections that the application use:
+
 ```
 <!-- DATA SERVICES -->
 <data-services default="my-app-db">
