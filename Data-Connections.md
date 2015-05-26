@@ -33,4 +33,25 @@ In this section of ```cosmo.config.xml``` you define all the connections that th
 </data-services>
 ```
 
+## Using Data Connection
 
+Using the default connection:
+
+```
+// Open connection
+Workspace.DataSource.Connect();
+
+// Execute a SQL query
+string sql = "SELECT * FROM SALES WHERE  saleid = @saleid";
+SqlCommand cmd = new SqlCommand(sql, Workspace.DataSource.Connection);
+cmd.Parameters.Add(new SqlParameter("@saleid", saleId));
+
+SqlDataReader reader = cmd.ExecuteReader();
+if (reader.Read())
+{
+   (...)
+}
+
+// Close connection
+Workspace.DataSource.Disconnect();
+```
