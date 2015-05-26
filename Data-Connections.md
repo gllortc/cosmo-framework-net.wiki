@@ -1,6 +1,14 @@
 Cosmo Data Services implements an unified data access layer to simplify developing with multiples data sources.
 
-### Configuration
+## Data Modules
+
+A Data Module is a simple element that implements a unified access to databases, and currently is based on Microsoft OleDb technology that allows to connect to multiple datasources (more information at https://msdn.microsoft.com/en-us/library/system.data.oledb.oledbconnection(v=vs.110).aspx).
+
+To develop a new module (for example, to use Excel as a datasource) you should create an implementation of abstract class ```Cosmo.Data.Connection.IDataModule```.
+
+At this moment Cosmo only implements the **SQL Server Data Module**: ```Cosmo.Data.Connection.Impl.SqlServerDataSourceImpl```.
+
+## Configuration
 
 In this section of ```cosmo.config.xml``` you define all the connections that the application use:
 
@@ -24,11 +32,5 @@ In this section of ```cosmo.config.xml``` you define all the connections that th
 
 </data-services>
 ```
-
-### Namespace
-```
-Cosmo.Data.Connection
-``` 
- 
 
 
