@@ -55,3 +55,10 @@ if (reader.Read())
 // Close connection
 Workspace.DataSource.Disconnect();
 ```
+
+Using a specific connection is the same but using its ```id``` (defined in the configuration):
+
+```
+Workspace.GetDataSource("corp-data").Connect();
+```
+
