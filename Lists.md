@@ -1,12 +1,12 @@
 Cosmo Data Services implements a layer for managing data lists. Data lists is a useful utility to implement groups of data that can be used in lists, comboboxes, radio buttons group or other similar controls. A typical example can be the country list in a signup form.
 
-The data can come from many sources (databases, REST/SOAP calls,...) and it depends from the module that you use. All modules must implement the abstract class ```Cosmo.Data.Lists.IDataList```.
+The data can come from many sources (databases, REST/SOAP calls,...) and it depends from the module that you use. All modules must implement the abstract class ```Cosmo.Data.Lists.IDataList```. At the moment Cosmo implement modules for static and SQL Server data lists.
 
 All data list must be defined in the ```cosmo.config.xml``` file.
 
 ## Static Data List
 
-A static list is an inmutable group of data. For example, the user gender (Male/Famale) can be a static list. 
+A static list is an inmutable group of data. For example, the user gender (Male/Famale) can be a static list. Cosmo provide the module ```Cosmo.Data.Lists.Impl.StaticDataListImpl``` that can be used as a static data list provider.
 
 ### Define a static list
 
