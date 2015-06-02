@@ -9,9 +9,11 @@ All data list must be defined in the ```cosmo.config.xml``` file.
 A static list is an inmutable group of data. For example, the user gender (Male/Famale) can be a static list. Cosmo provide the module ```Cosmo.Data.Lists.Impl.StaticDataListImpl``` that can be used as a static data list provider.
 
 ### Define a static list
+The definition of the modules is placed inside the ```data-services``` section:
 
 ```
 <data-services default="workspace-[%MACHINENAME%]">
+   (...)
    <data-lists>
       <data-list id="gender" driver="Cosmo.Data.Lists.Impl.StaticDataListImpl">
          <param key="default.value" value="0" />
