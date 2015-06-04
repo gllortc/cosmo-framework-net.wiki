@@ -2,8 +2,3 @@ Cosmo provide both authentication and authorization mechanisms to control the ap
 
 * [[Authetication]]
 * [[Authorization]]
-
-
-## Authorization
-_Authorization_ is the mechanism that software have to allow or deny users to use (or access) certains actions, views or processes in the application.
-
