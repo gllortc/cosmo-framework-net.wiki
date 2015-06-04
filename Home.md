@@ -10,7 +10,7 @@ Cosmo is developed in a modular architecure that enable developers to use the pr
 Management of all database (and other data sources) connections in a unique and simple to use interface. Supports all SQL operations, predefined lists and reports, etc.
 
 #### [[Security Services]]
-Authentication and athorization.
+Authentication and athorization mechanism to control the access to applications from users and external processes.
 
 #### [[UI Services]]
 Create views without HTML, CSS or JavaScript using a set of controls based on Bootstrap. All the UI needs to show a page is generated automatically by the UI Services using renderers.
