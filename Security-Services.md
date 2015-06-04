@@ -1,4 +1,4 @@
-Cosmo have authentication and authorization methods to control the application access by the users.
+Cosmo provide both authentication and authorization mechanisms to control the application access by the users (or other processes).
 
 ## Authetication
 _Authentication_ is the mechanism that allows known who is the user that access to the application.
