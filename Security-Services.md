@@ -12,3 +12,10 @@ At this moment Cosmo provide a security provides based on accounts stored in **S
 
 
 ### Configuration
+As all Cosmo configurations, the security configuration is defined in ```cosmo.config.xml``` file and all security parameters are englobed into ```security-services``` section.
+```
+<!-- SECURITY SERVICES -->
+<security-services default="sqlsrv" login-page="LoginPage">
+   <authentication-module id="sqlsrv" driver="Cosmo.Security.Auth.Impl.SqlServerAuthenticationImpl" />
+</security-services>
+```
