@@ -8,9 +8,9 @@ Cosmo provide both authentication and authorization mechanisms to control the ap
 ### Security Modules
 The security service is a modular service (like all other Cosmo services). It means that Cosmo support multiple security mechanisms like database, SO native, LDAP, oAuth...
 
-To develop a security module you must implement the abstract class ```Cosmo.Security.Auth.IAuthenticationModule```.
+To develop a security module you must implement the abstract class ```Cosmo.Security.Auth.SecurityModule```.
 
-At this moment Cosmo provide a security provides based on accounts stored in **SQL Server** database. The module is implemented in class ```Cosmo.Security.Auth.Impl.SqlServerAuthenticationImpl```.
+At this moment Cosmo provide a security provides based on accounts stored in **SQL Server** database. The module is implemented in class ```Cosmo.Security.Auth.Impl.SqlServerSecurityModule```.
 
 
 ### Configuration
@@ -19,7 +19,7 @@ As all Cosmo configurations, the security configuration is defined in ```cosmo.c
 <!-- SECURITY SERVICES -->
 <security-services default="sqlsrv" login-page="LoginPage">
 
-   <authentication-module id="sqlsrv" driver="Cosmo.Security.Auth.Impl.SqlServerAuthenticationImpl">
+   <authentication-module id="sqlsrv" driver="Cosmo.Security.Auth.Impl.SqlServerSecurityModule">
       <param key="security.LoginView" value="UserAuth"/>
       <param key="security.Enabled" value="1"/>
       <param key="security.bloquedip" value=""/>
