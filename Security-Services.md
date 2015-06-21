@@ -18,6 +18,14 @@ As all Cosmo configurations, the security configuration is defined in ```cosmo.c
 ```
 <!-- SECURITY SERVICES -->
 <security-services default="sqlsrv" login-page="LoginPage">
-   <authentication-module id="sqlsrv" driver="Cosmo.Security.Auth.Impl.SqlServerAuthenticationImpl" />
+
+   <authentication-module id="sqlsrv" driver="Cosmo.Security.Auth.Impl.SqlServerAuthenticationImpl">
+      <param key="security.LoginView" value="UserAuth"/>
+      <param key="security.Enabled" value="1"/>
+      <param key="security.bloquedip" value=""/>
+      <param key="security.verifymail" value="1"/>
+      <param key="security.encryptionkey" value="abcdefghijklmnopqrst"/>
+   </authentication-module>
+
 </security-services>
 ```
