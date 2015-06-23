@@ -37,3 +37,5 @@ All security operations of the current security module configured are exposed th
 Depending to the security module enabled, the authentication mechanism require that the users provide their credentials (usually login and password) to access to the application.
 
 #### Authorization
+
+**Authorization** is the mechanism that software have to allow or deny users to use (or access) certains actions, views or processes in the application.
