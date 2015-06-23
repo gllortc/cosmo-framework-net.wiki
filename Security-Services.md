@@ -6,7 +6,7 @@ Cosmo provide both authentication and authorization mechanisms to control the ap
 ***
 
 ### Security Modules
-The security service is a modular service (like all other Cosmo services). It means that Cosmo support multiple security mechanisms like database, SO native, LDAP, oAuth...
+The security service is a modular service (like all other Cosmo services). It means that Cosmo support multiple security mechanisms like database, OS native, LDAP, oAuth...
 
 To develop a security module you must implement the abstract class ```Cosmo.Security.Auth.SecurityModule```.
 
