@@ -1,1 +1,0 @@
-**Authorization** is the mechanism that software have to allow or deny users to use (or access) certains actions, views or processes in the application.
