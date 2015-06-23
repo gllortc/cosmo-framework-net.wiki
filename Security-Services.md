@@ -43,7 +43,8 @@ string login = "jdoe";
 string password = "mypass";
 if (!Workspace.SecurityService.IsAuthenticated)
 {
-   Workspace.SecurityService.Autenticate(login, password);
+   User user = Workspace.SecurityService.Autenticate(login, password);
+   Console.Write("Welcome again " + user.GetDisplayName() + "!");
 }
 ```
 
