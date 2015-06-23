@@ -10,7 +10,7 @@ The security service is a modular service (like all other Cosmo services). It me
 
 To develop a security module you must implement the abstract class ```Cosmo.Security.Auth.SecurityModule```.
 
-At this moment Cosmo provide a security provides based on accounts stored in **SQL Server** database. The module is implemented in class ```Cosmo.Security.Auth.Impl.SqlServerSecurityModule```.
+At this moment Cosmo provide a security provider based on accounts stored in **SQL Server** database. The module is implemented in class ```Cosmo.Security.Auth.Impl.SqlServerSecurityModule```.
 
 
 ### Configuration
