@@ -28,4 +28,7 @@ Actually Cosmo only use one module to authenticate and/or authorize. We can defi
 
 ### Using security in applications
 
-All security operations are located into the ```Workspace.SecurityService``` property.
+All security operations of the current security module configured are exposed through ```Workspace.SecurityService``` property.
+
+#### Authentication
+
