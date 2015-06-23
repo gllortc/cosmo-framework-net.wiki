@@ -29,3 +29,4 @@ As all Cosmo configurations, the security configuration is defined in ```cosmo.c
 
 </security-services>
 ```
+Actually Cosmo only use one module to authenticate and/or authorize. We can define multiple security modules in the configuration, but only the specified in ```default``` attribute (on tag ```security-services```) is used.
