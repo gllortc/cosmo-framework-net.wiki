@@ -1,9 +1,4 @@
-Cosmo provide both authentication and authorization mechanisms to control the application access by the users (or other processes).
-
-* [[Authetication]]
-* [[Authorization]]
-
-***
+Cosmo provide both authentication and authorization mechanisms to control the application access by the users (or other processes). 
 
 ### Security Modules
 The security service is a modular service (like all other Cosmo services). It means that Cosmo support multiple security mechanisms like database, OS native, LDAP, oAuth...
@@ -30,3 +25,7 @@ As all Cosmo configurations, the security configuration is defined in ```cosmo.c
 </security-services>
 ```
 Actually Cosmo only use one module to authenticate and/or authorize. We can define multiple security modules in the configuration, but only the specified in ```default``` attribute (on tag ```security-services```) is used.
+
+### Using security in applications
+
+All security operations are located into the ```Workspace.SecurityService``` property.
