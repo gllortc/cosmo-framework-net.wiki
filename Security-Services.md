@@ -41,8 +41,13 @@ To authenticate a user:
 ```
 string login = "jdoe";
 string password = "mypass";
-Workspace.SecurityService.Autenticate(login, password);
+if (!Workspace.SecurityService.IsAuthenticated)
+{
+   Workspace.SecurityService.Autenticate(login, password);
+}
 ```
+
+To access the current authenticated user session there are the ```Workspace.SecurityService.CurrentUser``` property. This instance of ```UserSession``` provide the user data (```User``` property) and utilities to check authorization for current user. In addition, ```UserSession``` class adds the possibility to generate and work with _tickets_ to validate user sessions.  
 
 #### Authorization
 
