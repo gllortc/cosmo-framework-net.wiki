@@ -2,5 +2,6 @@ This is the most powerful layer in Cosmo Framework. It allows develop web applic
 
 * [[Views]]
 * [[Renderers and Templates]]
+* [[UI Service Configuration]]
 
 
