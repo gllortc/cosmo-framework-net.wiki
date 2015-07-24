@@ -2,7 +2,9 @@ In Cosmo, a **View** is an element that can be send to a client (_browser_) to r
 
 ## What is a _View_?
 
-A view is, basically, something representable in a client browser
+A view is, basically, something representable in a client browser. 
+
+A view is created with controls (implementations of ```Cosmo.UI.Controls.Control```) and, when a client request the view, starts a life-cycle to execute the view logic for the request.
 
 ## Types of View
 
