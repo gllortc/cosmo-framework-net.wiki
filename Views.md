@@ -13,3 +13,11 @@ Currently there are three distinct types of views, each one created for specific
 ### PageView
 
 A PageView (```Cosmo.UI.PageView```) is a complete page
+
+### ModalView
+
+A ModalView (```Cosmo.UI.ModalView```) is a page created to be shown as a modal _form_.
+
+### PartialView
+
+A PartialView (```Cosmo.UI.PartialView```) is a content that can be shown as a part of another page (or modal form). It is useful for create refreshable regions (for example, a list).
