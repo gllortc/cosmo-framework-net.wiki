@@ -21,6 +21,23 @@ public override void InitPage()
    (...)
 }
 ```
+...and the modal declaration must have a similar apparence:
+```
+public class UploadModal : ModalView
+{
+   // Modal element unique identifier
+   private const string DOM_ID = "upload-modal";
 
+   public UploadModal(int objectId) : base(UploadModal.DOM_ID)
+   {
+      this.ObjectID = objectId;
+   }
+
+   public int ObjectID { get; set; }
+
+   public override void InitPage()
+   {
+      ...
+```
 
 
