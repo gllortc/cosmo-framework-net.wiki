@@ -6,6 +6,8 @@ A ModalView can be created using two methods:
 
 This way is for modal views which have a constant creation parameters. 
 
-> For example, imagine a modal form to upload files to a document, which is created in a [[PageView]]. In this view, we receive the parameters to show the document and, in fact, we have all we need to show the modal form.
+> For example, imagine a modal form to upload files to a document, which is shown in a [[PageView]]. In this view, we receive the parameters to show the document. We have all the information that we need to show the modal form (for example, the document identifier from database).
 
-This scenario is the most easy to develop. In tge main view ([[PageView]]), on InitPage event, 
+This scenario is the most easy to develop. In the main view ([[PageView]]), on ```InitPage´´´ event, we can declare the [[ModalView]] and then, add it to the modals collection in [[PageView]]:
+
+
