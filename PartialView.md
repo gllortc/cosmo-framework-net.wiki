@@ -1,0 +1,1 @@
+A PartialView (```Cosmo.UI.PartialView```) is a content that can be shown as a part of another page (or modal form). It is useful for create refreshable regions (for example, a list).
