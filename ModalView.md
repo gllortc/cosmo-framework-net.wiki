@@ -13,8 +13,10 @@ This scenario is the most easy to develop. In the main view ([[PageView]]), on `
 ```
 public override void InitPage()
 {
-   (...)
+   int documentID = Parameters.GetInteger("objId");
    
+   (...)
+
    UploadModal modal = new UploadModal(documentID);
    Modals.Add(modal);
 
