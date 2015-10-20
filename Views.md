@@ -26,16 +26,6 @@ Currently there are three distinct types of views, each one created for specific
 * [[ModalView]]
 * [[PartialView]]
 
-### ModalView
-
-A ModalView (```Cosmo.UI.ModalView```) is a page created to be shown as a modal _form_.
-
-A ModalView can be created in two ways:
-
-#### Way 1
-
-This way is for modal views which have a constant creation parameters. For example, imagine a modal form to upload files to a document.
-
 ### PartialView
 
 A PartialView (```Cosmo.UI.PartialView```) is a content that can be shown as a part of another page (or modal form). It is useful for create refreshable regions (for example, a list). 
