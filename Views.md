@@ -22,9 +22,9 @@ If a request for the view is a _postback_ from a form (```FormControl```), this 
 
 Currently there are three distinct types of views, each one created for specific representation of data:
 
-### PageView
-
-A PageView (```Cosmo.UI.PageView```) is a complete page, which can contain controls, _Modal Views_ and/or _Partial Views_.
+* [[PageView]]
+* [[ModalView]]
+* [[PartialView]]
 
 ### ModalView
 
