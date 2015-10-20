@@ -42,4 +42,24 @@ public class UploadModal : ModalView
       ...
 ```
 
+### Method 2
 
+This way is for modal views which have a creation parameters which depends on a variable values. 
+
+> For example, imagine a modal form to show country information depending on a _ComboBox_ control placen in a [[PageView]]. We need to pass the country selected by the user to the modal via POST or GET.
+
+This scenario is a Little more complex tan the other, but easy. In the main ([[PageView]]), on ```InitPage``` event, we can declare the [[ModalView]] and then, add it to the modals collection in [[PageView]]:
+
+```
+public override void InitPage()
+{
+   int documentID = Parameters.GetInteger("objId");
+   
+   (...)
+
+   UploadModal modal = new UploadModal(documentID);
+   Modals.Add(modal);
+
+   (...)
+}
+```
