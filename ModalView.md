@@ -10,4 +10,17 @@ This way is for modal views which have a constant creation parameters.
 
 This scenario is the most easy to develop. In the main view ([[PageView]]), on ```InitPage´´´ event, we can declare the [[ModalView]] and then, add it to the modals collection in [[PageView]]:
 
+```
+public override void InitPage()
+{
+   (...)
+   
+   UploadModal modal = new UploadModal(documentID);
+   Modals.Add(modal);
+
+   (...)
+}
+´´´
+
+
 
