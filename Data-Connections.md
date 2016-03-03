@@ -16,14 +16,14 @@ In this section of ```cosmo.config.xml``` you define all the connections that th
 <!-- DATA SERVICES -->
 <data-services default="my-app-db">
 
-  <connection id="my-app-db" driver="Cosmo.Data.Connection.Impl.SqlServerDataSourceImpl">
+  <connection id="my-app-db" driver="Cosmo.Data.Connection.Impl.SqlServerDataModule">
     <param key="db.server" value="SQLEXPRESS" />
     <param key="db.schema" value="APP_DATA" />
     <param key="db.login" value="sa" />
     <param key="db.password" value="xxxxx" />
   </connection>
 
-  <connection id="corp-data" driver="Cosmo.Data.Connection.Impl.SqlServerDataSourceImpl">
+  <connection id="corp-data" driver="Cosmo.Data.Connection.Impl.SqlServerDataModule">
     <param key="db.server" value="ACME_SQLSRV" />
     <param key="db.schema" value="ACME_DATA" />
     <param key="db.login" value="sa" />
@@ -61,4 +61,3 @@ Using a specific connection is the same but using its ```id``` (defined in the c
 ```
 Workspace.GetDataSource("corp-data").Connect();
 ```
-
