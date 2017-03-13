@@ -8,9 +8,15 @@ Currently there are three distinct types of views, each one created for specific
 
 ## Implementing a view
 
-To implement a view, you need to understand the view life-cycle. When a browser calls a view, the following calls will be performed:
+To create a view you need to implement one of the three types of views:
+
+* ```Cosmo.UI.PageView```
+* ```Cosmo.UI.ModalView```
+* ```Cosmo.UI.PartialView```
 
 ### View life-cycle
+
+To implement a view, you need to understand the view life-cycle. When a browser calls a view, the following calls will be performed:
 
 #### InitPage
 
