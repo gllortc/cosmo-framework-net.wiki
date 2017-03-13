@@ -1,10 +1,14 @@
-In Cosmo, a **View** is an element that can be send to a client (_browser_) to represent anything representable with HTML. There are three types of views.
+In Cosmo, a **View** is an element that can be send to a client (_browser_) to represent anything representable with HTML. There are three types of views. A view is created using a combination of **controls** (implementations of ```Cosmo.UI.Controls.Control```).
 
-## What is a _View_?
+Currently there are three distinct types of views, each one created for specific representation of data:
 
-A view is, basically, something representable in a client browser. 
+* [[PageView]]
+* [[ModalView]]
+* [[PartialView]] 
 
-A view is created with controls (implementations of ```Cosmo.UI.Controls.Control```) and, when a client request the view, starts a life-cycle, which calls methods that the view must implement:
+## Implementing a view
+
+To implement a view, you need to understand the view life-cycle. When a browser calls a view, the following calls will be performed:
 
 ### InitPage
 
@@ -18,10 +22,5 @@ If a request for the view is a _postback_ from a form (```FormControl```), this 
 
 ### LoadPage
 
-## Types of View
 
-Currently there are three distinct types of views, each one created for specific representation of data:
 
-* [[PageView]]
-* [[ModalView]]
-* [[PartialView]] 
