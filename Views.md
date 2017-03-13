@@ -10,9 +10,9 @@ Currently there are three distinct types of views, each one created for specific
 
 To create a view you need to implement one of the three types of views:
 
-* ```Cosmo.UI.PageView```
-* ```Cosmo.UI.ModalView```
-* ```Cosmo.UI.PartialView```
+* ```Cosmo.UI.PageView``` for a standard page
+* ```Cosmo.UI.ModalView``` for a modal views
+* ```Cosmo.UI.PartialView``` for a partial views included in a standard page
 
 ### View life-cycle
 
