@@ -10,17 +10,19 @@ Currently there are three distinct types of views, each one created for specific
 
 To implement a view, you need to understand the view life-cycle. When a browser calls a view, the following calls will be performed:
 
-### InitPage
+### View life-cycle
+
+#### InitPage
 
 This is the first method called and usually the page construction is placed here.
 
-### FormDataReceived
+#### FormDataReceived
 
 If a request for the view is a _postback_ from a form (```FormControl```), this method is called and via parameters the form with the data received is provided.
 
-### FormDataLoad
+#### FormDataLoad
 
-### LoadPage
+#### LoadPage
 
 
 
