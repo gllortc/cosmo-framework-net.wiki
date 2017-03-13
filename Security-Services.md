@@ -7,6 +7,8 @@ To develop a security module you must implement the abstract class ```Cosmo.Secu
 
 At this moment Cosmo provide a security provider based on accounts stored in **SQL Server** database. The module is implemented in class ```Cosmo.Security.Auth.Impl.SqlServerSecurityModule```.
 
+All security operations of the current security module configured are exposed through ```Workspace.SecurityService``` property.
+
 
 ### Configuration
 As all Cosmo configurations, the security configuration is defined in ```cosmo.config.xml``` file and all security parameters are englobed into ```security-services``` section.
@@ -26,11 +28,7 @@ As all Cosmo configurations, the security configuration is defined in ```cosmo.c
 ```
 Actually Cosmo only use one module to authenticate and/or authorize. We can define multiple security modules in the configuration, but only the specified in ```default``` attribute (on tag ```security-services```) is used.
 
-### Using security in applications
-
-All security operations of the current security module configured are exposed through ```Workspace.SecurityService``` property.
-
-#### Authentication
+### Authentication
 
 **Authentication** is the mechanism that allows known who is the user that access to the application.
 
@@ -50,6 +48,6 @@ if (!Workspace.SecurityService.IsAuthenticated)
 
 To access the current authenticated user session there are the ```Workspace.SecurityService.CurrentUser``` property. This instance of ```UserSession``` provide the user data (```User``` property) and utilities to check authorization for current user. In addition, ```UserSession``` class adds the possibility to generate and work with _tickets_ to validate user sessions.  
 
-#### Authorization
+### Authorization
 
 **Authorization** is the mechanism that software have to allow or deny users to use (or access) certains actions, views or processes in the application.
