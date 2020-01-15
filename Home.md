@@ -13,7 +13,7 @@ Management of all database (and other data sources) connections in a unique and 
 Authentication and athorization mechanism to control the access to applications from users and external processes.
 
 #### [[UI Services]]
-Create views without HTML, CSS or JavaScript using a set of controls based on Bootstrap. All the UI needs to show a page is generated automatically by the UI Services using renderers.
+Create views without HTML, CSS or JavaScript using a set of controls based on Bootstrap. All the UI needed to create a page is generated automatically by the UI Services rendering all used objects.
 
 #### [[Communication Services]]
 Send and receive data in multiple ways. Private messaging between users.
